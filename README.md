@@ -1,46 +1,68 @@
-# EC2 Soluções em Tecnologia
+# EC2 Soluções em Tecnologia — Landing Page
 
-Site institucional da **EC2 Soluções em Tecnologia** — representante oficial da
-**Fiorilli Software** para modernização da gestão pública municipal.
+A fast, single-page marketing site for **EC2 Soluções em Tecnologia**, the official
+representative of **Fiorilli Software** for public-sector (municipal government)
+management systems in São Paulo, Brazil.
 
-Reformulação completa do site em **Vite + React**, com identidade visual própria
-("Blueprint da boa gestão") derivada da marca EC2: grafite profundo + gradiente
-ouro/âmbar, tipografia editorial (Fraunces), grade técnica e cards de sistemas.
+## About this project
+
+This is a **side project** built for the company with one goal: **ship a fast, polished
+landing page quickly**. The whole thing — layout, design system, copy structure, and
+component code — was built with **Claude** (Anthropic's Claude Code), keeping the scope
+tight and the output production-ready.
+
+No heavy framework, no CSS library, no CMS — just a static Vite + React build that loads
+instantly and is trivial to deploy anywhere.
+
+## Highlights
+
+- **Ship-fast focus** — from idea to deployable site in a single sitting, built with Claude.
+- **Own visual identity** — "Blueprint of good governance": deep graphite + gold/amber
+  gradient, editorial typography, technical grid, system cards.
+- **Zero CSS framework** — hand-crafted design system in `src/styles.css`.
+- **Lightweight & fast** — static output, no runtime dependencies beyond React.
+- **Accessible motion** — reveal-on-scroll and animated counters that respect
+  `prefers-reduced-motion`.
+- **WhatsApp-first contact** — the contact form hands off a pre-filled message to WhatsApp,
+  no backend required.
 
 ## Stack
 
-- **Vite 5** + **React 18** (sem framework de CSS — CSS artesanal em `src/styles.css`)
-- Tipografia: Fraunces (display) · Instrument Sans (corpo) · IBM Plex Mono (labels)
-- Animações via CSS + IntersectionObserver (`src/hooks/useReveal.js`), com respeito
-  a `prefers-reduced-motion`
+- **Vite 5** + **React 18**
+- Plain CSS design system (`src/styles.css`)
+- Typography: Fraunces (display) · Instrument Sans (body) · IBM Plex Mono (labels)
+- Animations via CSS + IntersectionObserver (`src/hooks/useReveal.js`)
 
-## Rodando
+## Running locally
 
 ```bash
 npm install
-npm run dev      # servidor de desenvolvimento (http://localhost:5173)
-npm run build    # build de produção em dist/
-npm run preview  # pré-visualiza o build
+npm run dev      # dev server at http://localhost:5173
+npm run build    # production build in dist/
+npm run preview  # preview the production build
 ```
 
-## Estrutura
+## Structure
 
 ```
-public/                 logos EC2 e Fiorilli (extraídas do site original)
+public/                 EC2 and Fiorilli logos
 src/
   components/           Nav, Hero, Marquee, Sobre, Diferenciais, Sistemas, Contato, Footer, Icons
-  data/content.js       conteúdo institucional + módulos Fiorilli + contatos
-  hooks/useReveal.js    reveal-on-scroll e contador animado
-  styles.css            sistema de design completo
+  data/content.js       institutional copy + Fiorilli modules + contact info
+  hooks/useReveal.js    reveal-on-scroll and animated counter
+  styles.css            full design system
 ```
 
-## Seções
+## Sections
 
-Início · Sobre · Diferenciais · Sistemas (10 módulos Fiorilli) · Contato
+Home · About · Differentiators · Systems (10 Fiorilli modules) · Contact
 
-O formulário de contato encaminha a solicitação pré-preenchida via WhatsApp.
-Ajuste número, e-mail e região em `src/data/content.js` (`CONTACT`).
+Edit contact number, email, and region in `src/data/content.js` (`CONTACT`).
 
 ## Deploy
 
-Projeto estático — publique a pasta `dist/` em Vercel, Netlify ou similar.
+Fully static — publish the `dist/` folder to Vercel, Netlify, or any static host.
+
+---
+
+Built with [Claude Code](https://claude.com/claude-code).
